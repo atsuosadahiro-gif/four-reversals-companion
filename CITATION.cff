@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software and the related article."
+title: "Verification software for Four reversals in minimax-regret demand for a binary prediction experiment"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Sadahiro
+    given-names: Atsuo
+    orcid: "https://orcid.org/0009-0007-0245-0426"
+references:
+  - type: article
+    authors:
+      - family-names: Sadahiro
+        given-names: Atsuo
+    title: "Four reversals in minimax-regret demand for a binary prediction experiment"
+    url: "https://hexagonmath.org/2612.03718v1"
+    year: 2026
